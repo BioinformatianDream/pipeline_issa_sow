@@ -1,0 +1,45 @@
+2026-09-18 15:36:10,432 - INFO - Démarrage du programme PubMed
+2026-09-18 15:36:10,432 - INFO - la Thématique choisis est la resistance aux antibiotiques : antibiotic resistance
+2026-09-18 15:36:10,432 - INFO - Début de la recherche : antibiotic resistance
+2026-09-18 15:36:13,963 - INFO - Recherche terminée : 150 PMID récupérés
+2026-09-18 15:36:14,963 - INFO - Récupération de 150 articles...
+2026-09-18 15:36:17,498 - INFO - 150 articles récupérés avec succès.
+2026-09-18 15:36:17,500 - INFO - 150 articles correctement extraits.
+2026-09-18 15:36:17,518 - INFO - Fichier CSV créé avec succès : pubmed_resultats.csv
+2026-09-18 15:36:18,908 - INFO - NumExpr defaulting to 4 threads.
+2026-09-18 15:36:49,011 - INFO - Fichier chargé : pubmed_resultats.csv
+2026-09-18 15:36:49,012 - INFO - Dimensions initiales : (150, 6)
+2026-09-18 15:36:49,012 - INFO - Début de l'inspection des données
+2026-09-18 15:36:49,013 - INFO - Nombre de lignes : 150
+2026-09-18 15:36:49,013 - INFO - Nombre de colonnes : 6
+2026-09-18 15:36:49,024 - INFO - Colonnes : ['PMID', 'Titre', 'Abstract', 'Auteurs', 'Journal', 'Année']
+2026-09-18 15:36:49,054 - INFO - Valeurs manquantes :
+PMID        0
+Titre       0
+Abstract    2
+Auteurs     0
+Journal     0
+Année       0
+dtype: int64
+2026-09-18 15:36:49,054 - INFO - Inspection terminée
+2026-09-18 15:36:49,057 - INFO - Début du nettoyage des données
+2026-09-18 15:36:49,078 - INFO - Nombre de doublons détectés sur PMID : 0
+2026-09-18 15:36:49,184 - INFO - Dimensions après nettoyage : (150, 6)
+2026-09-18 15:36:49,184 - INFO - Début de l'extraction des entités biologiques
+2026-09-18 15:36:49,207 - INFO - Extraction des entités terminée
+2026-09-18 15:36:49,376 - INFO - Fichier Parquet créé : pubmed.parquet
+2026-09-18 15:37:07,551 - INFO - Fichier Parquet chargé avec succès.
+2026-09-18 15:37:07,551 - INFO - Dimensions du fichier : (150, 9)
+2026-09-18 15:37:07,557 - INFO - Nombre total d'articles : 150
+2026-09-18 15:37:07,567 - INFO - Répartition des publications par année calculée.
+2026-09-18 15:37:13,300 - INFO - Fichier Parquet chargé avec succès.
+2026-09-18 15:37:13,310 - INFO - Entités biologiques sauvegardées dans entite_biologiques.parquet
+2026-09-18 15:40:47,382 - INFO - Fichier entite_biologiques.parquet chargé.
+2026-09-18 15:40:47,389 - INFO - Fréquence des entités calculée.
+2026-09-18 15:40:47,392 - INFO - Nombre total d'occurrences : 133
+2026-09-18 15:40:47,393 - INFO - Nombre d'entités différentes : 22
+2026-09-18 15:40:47,393 - INFO - Occurrence moyenne : 6.05
+2026-09-18 15:41:05,043 - INFO - Fichier Parquet chargé avec succès.
+2026-09-18 15:41:06,847 - INFO - Heatmap créée et sauvegardée avec succès.
+2026-09-18 15:41:23,808 - INFO - Fichier Parquet chargé avec succès.
+2026-09-18 15:41:25,123 - INFO - Graphique des 10 entités créé avec succès.
